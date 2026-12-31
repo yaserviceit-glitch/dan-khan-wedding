@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ບັດເຊີນ | ແດນພູເຂົາ &amp; ຂັນເງິນ (Dan &amp; Khan) — 01.02.2027</title>
+  <meta name="description" content="ບັດເຊີນງານມຸງຄຸນສົມລົດ ທ້າວ ແດນພູເຂົາ ສິງດາລາ &amp; ນາງ ຂັນເງິນ ຄຳພັນທອງ — ວັນຈັນ ທີ 1 ກຸມພາ 2027 (01.02.2027)" />
+  <meta property="og:title" content="ບັດເຊີນ | Dan &amp; Khan — 01.02.2027" />
+  <meta property="og:description" content="ຂໍຮຽນເຊີນຮ່ວມງານມຸງຄຸນສົມລົດ ທ້າວ ແດນພູເຂົາ ສິງດາລາ &amp; ນາງ ຂັນເງິນ ຄຳພັນທອງ" />
+  <meta property="og:image" content="photos/prewed-royal.jpg" />
+  <link rel="icon" type="image/png" href="Dankhan/1.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Noto+Sans+Lao:wght@300;400;500;600;700&family=Noto+Serif+Lao:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Petals Layer -->
+  <div class="petals-layer" id="petalsLayer" aria-hidden="true"></div>
+
+  <!-- 1. Cinematic Envelope / Cover Overlay -->
+  <section class="cover-overlay" id="coverOverlay" aria-label="ໜ້າປົກບັດເຊີນ">
+    <div class="cover-backdrop-photo" aria-hidden="true"></div>
+    <div class="cover-card-red">
+      <div class="cover-card-frame" aria-hidden="true"></div>
+      <p class="cover-kicker" data-i18n="cover_kicker">WEDDING INVITATION OF</p>
+
+      <div class="cover-seal-wrap">
+        <img src="Dankhan/1.png" alt="Dan &amp; Khan Monogram" class="cover-seal-img" />
+      </div>
+
+      <h1 class="cover-script-names">
+        <span>Dan</span>
+        <svg class="flutes-svg" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+          <path d="M21 8L25 27C25.5 30 22 33 19 33C16 33 13 30 13.5 27L17.5 8H21Z" stroke="#e7cfa0" stroke-width="1.6" stroke-linejoin="round" />
+          <line x1="19" y1="33" x2="19" y2="48" stroke="#e7cfa0" stroke-width="1.6" />
+          <line x1="13" y1="48" x2="25" y2="48" stroke="#e7cfa0" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M46.5 8L50.5 27C51 30 48 33 45 33C42 33 38.5 30 39 27L43 8H46.5Z" stroke="#e7cfa0" stroke-width="1.6" stroke-linejoin="round" />
+          <line x1="45" y1="33" x2="45" y2="48" stroke="#e7cfa0" stroke-width="1.6" />
+          <line x1="39" y1="48" x2="51" y2="48" stroke="#e7cfa0" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M29 4C31 2 33 2 35 4" stroke="#e7cfa0" stroke-width="1.3" stroke-linecap="round" />
+          <circle cx="32" cy="7" r="1.4" fill="#e7cfa0" />
+        </svg>
+        <span>Khan</span>
+      </h1>
+
+      <p class="cover-lao-couple" data-i18n="cover_lao_couple">ທ້າວ ແດນພູເຂົາ ສິງດາລາ &amp; ນາງ ຂັນເງິນ ຄຳພັນທອງ</p>
+
+      <!-- Intertwined Wedding Rings & Swirl Line Art -->
+      <svg class="rings-swirl-svg" viewBox="0 0 360 72" fill="none" aria-hidden="true">
+        <path d="M12 42C45 42 58 26 76 26C86 26 90 36 82 40C74 44 68 35 76 29C92 17 125 38 148 38" stroke="#e7cfa0" stroke-width="1.3" stroke-linecap="round" opacity="0.92" />
+        <path d="M212 38C235 38 268 17 284 29C292 35 286 44 278 40C270 36 274 26 284 26C302 26 315 42 348 42" stroke="#e7cfa0" stroke-width="1.3" stroke-linecap="round" opacity="0.92" />
+        <ellipse cx="164" cy="36" rx="28" ry="18" transform="rotate(-24 164 36)" stroke="#ffffff" stroke-width="1.9" />
+        <ellipse cx="164" cy="36" rx="24" ry="14" transform="rotate(-24 164 36)" stroke="#e7cfa0" stroke-width="1" opacity="0.9" />
+        <ellipse cx="196" cy="39" rx="28" ry="18" transform="rotate(24 196 39)" stroke="#ffffff" stroke-width="1.9" />
+        <ellipse cx="196" cy="39" rx="24" ry="14" transform="rotate(24 196 39)" stroke="#e7cfa0" stroke-width="1" opacity="0.9" />
+      </svg>
+
+      <p class="cover-invite-label" data-i18n="cover_invite_label">INVITATION</p>
+
+      <div class="cover-white-box">
+        <span class="cover-guest-salutation" data-i18n="cordially_inviting">ຂໍຮຽນເຊີນ</span>
+        <strong class="cover-guest-name" id="guestNameCover">ແຂກຜູ້ມີກຽດ</strong>
+      </div>
+
+      <p class="cover-date-line">01.02.2027 &bull; <span data-i18n="cover_venue_inline">ພັດຕະຄານ ຊຽງຂວາງໃໝ່</span></p>
+      <p class="cover-apology-line" data-i18n="apology_note">( ຂໍອະໄພທີ່ບໍ່ໄດ້ມາຮຽນເຊີນທ່ານ ດ້ວຍຕົນເອງ )</p>
+
+      <button class="btn btn-gold btn-open" id="openInviteBtn" type="button">
+        <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="M3 7l9 6 9-6" />
+        </svg>
+        <span data-i18n="open_btn">ເປີດບັດເຊີນ</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Sticky Glassmorphic Topbar -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <a href="#hero" class="brand" aria-label="Dan &amp; Khan">
+        <img src="Dankhan/1.png" alt="DK" class="brand-logo" />
+        <span>Dan &amp; Khan</span>
+      </a>
+      <nav class="nav-links" aria-label="ເມນູຫຼັກ">
+        <a href="#invitation" data-i18n="nav_invite">ບັດເຊີນ</a>
+        <a href="#couple" data-i18n="nav_couple">ຄູ່ບ່າວສາວ</a>
+        <a href="#schedule" data-i18n="nav_schedule">ກຳນົດການ</a>
+        <a href="#gallery" data-i18n="nav_gallery">ຮູບພາບ</a>
+        <a href="#venue" data-i18n="nav_venue">ສະຖານທີ່</a>
+        <a href="#gift" data-i18n="nav_gift">ຂອງຂວັນ</a>
+        <a href="#rsvp" data-i18n="nav_rsvp">ຕອບຮັບ</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="icon-btn lang-btn" id="langToggleBtn" type="button" title="ປ່ຽນພາສາ / Switch Language">
+          EN
+        </button>
+        <button class="icon-btn music-btn" id="musicToggleBtn" type="button" title="ເປີດ/ປິດ ເພງ: Young and Beautiful" aria-label="ເປີດ/ປິດ ເພງ" aria-pressed="false">
+          <svg class="eq-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect class="eq-bar eq-1" x="4" y="10" width="3" height="10" rx="1.5" />
+            <rect class="eq-bar eq-2" x="10.5" y="5" width="3" height="15" rx="1.5" />
+            <rect class="eq-bar eq-3" x="17" y="12" width="3" height="8" rx="1.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="MP3/Lana%20Del%20Rey%20-%20Young%20and%20Beautiful%20-%20LanaDelReyVEVO.mp3" type="audio/mpeg" />
+  </audio>
+
+  <main id="mainContent">
+    <!-- 2. Cinematic Full-Bleed Photo Hero -->
+    <section class="hero-showcase" id="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="photos/prewed-outdoor-hero.jpg" alt="Dan &amp; Khan Outdoor Pre-wedding" class="hero-bg-img" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-showcase-inner">
+        <div class="hero-copy-top">
+          <p class="hero-eyebrow" data-i18n="hero_save_date">SAVE THE DATE &bull; 01.02.2027</p>
+          <h1 class="hero-display-names">Dan <span>&amp;</span> Khan</h1>
+          <p class="hero-lao-subtitle" data-i18n="cover_lao_couple">ທ້າວ ແດນພູເຂົາ ສິງດາລາ &amp; ນາງ ຂັນເງິນ ຄຳພັນທອງ</p>
+        </div>
+
+        <div class="hero-copy-bottom">
+          <!-- Glassmorphic Countdown Timer -->
+          <div class="countdown countdown-glass" id="countdown" aria-label="ນັບຖອຍຫຼັງສູ່ວັນງານ">
+            <div class="count-box">
+              <span class="count-num" id="cdDays">00</span>
+              <span class="count-label" data-i18n="cd_days">ມື້</span>
+            </div>
+            <div class="count-box">
+              <span class="count-num" id="cdHours">00</span>
+              <span class="count-label" data-i18n="cd_hours">ຊົ່ວໂມງ</span>
+            </div>
+            <div class="count-box">
+              <span class="count-num" id="cdMinutes">00</span>
+              <span class="count-label" data-i18n="cd_minutes">ນາທີ</span>
+            </div>
+            <div class="count-box">
+              <span class="count-num" id="cdSeconds">00</span>
+              <span class="count-label" data-i18n="cd_seconds">ວິນາທີ</span>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#rsvp" class="btn btn-gold" data-i18n="cta_rsvp">ຢືນຢັນການຮ່ວມງານ (RSVP)</a>
+            <button class="btn btn-glass" id="addToCalendarBtn" type="button" data-i18n="cta_calendar">
+              + ເພີ່ມໃສ່ປະຕິທິນ
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <a href="#invitation" class="hero-scroll-cue" aria-label="ເລື່ອນລົງເພື່ອເບິ່ງບັດເຊີນ">
+        <span data-i18n="scroll_down">ເລື່ອນລົງ</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- 3. Official Lao Invitation Card (Overlaps Hero) -->
+    <section class="section-invitation" id="invitation">
+      <div class="container">
+        <div class="invitation-card reveal">
+          <div class="invitation-card-border" aria-hidden="true"></div>
+
+          <div class="hero-seal-badge">
+            <img src="Dankhan/1.png" alt="Dan &amp; Khan Monogram" />
+          </div>
+
+          <h2 class="hero-card-heading">
+            <span class="heading-lao" data-i18n="card_heading_lao">ບັດເຊີນ</span>
+            <span class="heading-en">INVITATION</span>
+          </h2>
+
+          <p class="hero-script-title">Dan &amp; Khan</p>
+
+          <!-- Personalized Guest Box -->
+          <div class="hero-invitation-box">
+            <span class="hero-inv-tag" data-i18n="cordially_inviting">ຂໍຮຽນເຊີນ</span>
+            <div class="hero-white-namebox">
+              <strong id="guestNameInline">ແຂກຜູ້ມີກຽດ</strong>
+            </div>
+          </div>
+
+          <!-- Official Hosts Panel -->
+          <div class="hosts-panel">
+            <div class="hosts-col">
+              <h3 class="hosts-title" data-i18n="groom_hosts_title">ເຈົ້າພາບຝ່າຍຊາຍ</h3>
+              <ul class="hosts-list" id="groomHostsList">
+                <li>ທ່ານ ສຸດຖະໜອມ + ນາງ ພຸດມະນີ ສິງດາລາ</li>
+                <li>ທ່ານ ອຸດອນ + ນາງ ຫຼ້າຊາຕີ ສິງດາລາ</li>
+                <li>ທ່ານ ຄຳສະຫ່ວາງ + ນາງ ເສີມໄພວັນ ຈັນທະຣາສີ</li>
+                <li>ທ່ານ ສຸດແສນແພງ + ນາງ ໄຜ່ຄຳ ສິງດາລາ</li>
+                <li>ທ່ານ ໝອນ ນວນສີວົງ + ນາງ ອັກສອນໄຊ ລັດຕະນະວົງ</li>
+                <li>ທ່ານ ສອນທະນູ + ນາງ ນາວິລັດ ສິງດາລາ</li>
+              </ul>
+            </div>
+
+            <div class="hosts-divider" aria-hidden="true"></div>
+
+            <div class="hosts-col">
+              <h3 class="hosts-title" data-i18n="bride_hosts_title">ເຈົ້າພາບຝ່າຍຍິງ</h3>
+              <ul class="hosts-list" id="brideHostsList">
+                <li>ທ່ານ ວັນເຮືອງ ຄຳພັນທອງ</li>
+                <li>ທ່ານ ດາວວີ + ນາງ ທອງວັນ ຄຳພັນທອງ</li>
+                <li>ທ່ານ ສຸຕ່ຳ + ນາງ ວຽງແກ້ວ ຄຳພັນທອງ</li>
+                <li>ທ່ານ ພ/ທ ສິງວົງໄຊ + ນາງ ຄຳສີ ເພັດທະວີຄຳ</li>
+                <li>ທ່ານ ຄອນ + ນາງ ຄຳມົນ ນັນທະວົງວິໄລ</li>
+                <li>ທ່ານ ສີວອງ + ນາງ ຄຳຫຼ້າ ຄຳພັນທອງ</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Couple Display with DK Crest -->
+          <div class="couple-display">
+            <div class="couple-person">
+              <h3 data-i18n="groom_full">ທ້າວ ແດນພູເຂົາ ສິງດາລາ</h3>
+              <span class="role-sub" data-i18n="groom_sub">( ຜູ້ເປັນລູກ ແລະ ຫຼານຊາຍ )</span>
+            </div>
+            <div class="couple-dk-badge">
+              <img src="Dankhan/1.png" alt="DK" />
+            </div>
+            <div class="couple-person">
+              <h3 data-i18n="bride_full">ນາງ ຂັນເງິນ ຄຳພັນທອງ</h3>
+              <span class="role-sub" data-i18n="bride_sub">( ຜູ້ເປັນລູກ ແລະ ຫຼານສາວ )</span>
+            </div>
+          </div>
+
+          <!-- Official Lao Invitation Body Text -->
+          <div class="invitation-prose">
+            <p data-i18n="prose_1">
+              ພິທີສູ່ຂວັນຈະໄດ້ຈັດຂຶ້ນບ້ານເຈົ້າສາວບ້ານໂຕນໄຕ້ ( ຕໍ່ໜ້າຫ້ອງການຕາແສງກາງແສນ ) ໃນມື້ແຮມ 10 ຄ່ຳເດືອນ 2 ພສ 2569 ກົງກັບວັນຈັນທີ 1 ກຸມພາ 2027 ເວລາ 10 ໂມງ
+            </p>
+            <p data-i18n="prose_2">
+              ຫຼັງຈາກນັ້ນ 19:00 ເຊີນຮັບປະທານອາຫານ (ພັດຕະຄານຊຽງຂວາງໃໝ່) ເພື່ອເປັນສິລິມຸງຄຸນແກ່ຄູ່ສ້າງຄອບຄົວໃໝ່
+            </p>
+          </div>
+
+          <p class="hero-apology" data-i18n="apology_note">( ຂໍອະໄພທີ່ບໍ່ໄດ້ມາຮຽນເຊີນທ່ານ ດ້ວຍຕົນເອງ )</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Editorial Couple Showcase -->
+    <section class="section section-couple" id="couple">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">The Happy Couple</span>
+          <h2 class="section-title" data-i18n="couple_title">ຄູ່ບ່າວສາວ &amp; ຄວາມຮັກ</h2>
+          <p class="section-subtitle" data-i18n="couple_subtitle">
+            ສອງຫົວໃຈລວມເປັນໜຶ່ງ ເລີ່ມຕົ້ນການເດີນທາງບົດໃໝ່ຮ່ວມກັນໃນວັນທີ 01.02.2027
+          </p>
+          <div class="ornament-divider" aria-hidden="true"><span>&#10086;</span></div>
+        </div>
+
+        <div class="editorial-grid">
+          <div class="editorial-arch-wrap reveal">
+            <div class="arch-frame">
+              <img
+                src="photos/prewed-royal.jpg"
+                alt="ທ້າວ ແດນພູເຂົາ &amp; ນາງ ຂັນເງິນ"
+                class="arch-photo"
+                loading="lazy"
+              />
+            </div>
+            <span class="arch-date-badge">01 &bull; 02 &bull; 2027</span>
+          </div>
+
+          <div class="editorial-story reveal">
+            <blockquote class="love-quote" data-i18n="love_quote">
+              &ldquo;ທຸກຄວາມຊົງຈຳທີ່ງົດງາມ ເລີ່ມຕົ້ນຈາກຄວາມຮັກ, ຄວາມເຂົ້າໃຈ ແລະ ການກ້າວເດີນຄຽງຄູ່ກັນຕະຫຼອດໄປ&rdquo;
+            </blockquote>
+
+            <div class="couple-cards-stack">
+              <article class="profile-mini-card">
+                <span class="profile-role" data-i18n="groom_role_label">ເຈົ້າບ່າວ &bull; THE GROOM</span>
+                <h3 data-i18n="groom_full">ທ້າວ ແດນພູເຂົາ ສິງດາລາ</h3>
+                <p data-i18n="groom_display_en">Danphoukhao Singdala</p>
+              </article>
+
+              <article class="profile-mini-card">
+                <span class="profile-role" data-i18n="bride_role_label">ເຈົ້າສາວ &bull; THE BRIDE</span>
+                <h3 data-i18n="bride_full">ນາງ ຂັນເງິນ ຄຳພັນທອງ</h3>
+                <p data-i18n="bride_display_en">Khanngern Khamphanthong</p>
+              </article>
+            </div>
+
+            <figure class="editorial-studio-mat">
+              <img
+                src="photos/prewed-studio.jpg"
+                alt="Dan &amp; Khan Studio Portrait"
+                class="studio-photo"
+                loading="lazy"
+              />
+              <figcaption data-i18n="studio_caption">Forever begins on 01 February 2027</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Schedule & Dress Code (featuring Traditional Baci Portrait) -->
+    <section class="section section-tinted" id="schedule">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Monday, 01 February 2027</span>
+          <h2 class="section-title" data-i18n="schedule_title">ກຳນົດການງານມຸງຄຸນ</h2>
+          <p class="section-subtitle" data-i18n="lunar_date_sub">
+            ມື້ແຮມ 10 ຄ່ຳ ເດືອນ 2 ພ.ສ 2569 ກົງກັບ ວັນຈັນ ທີ 1 ກຸມພາ 2027
+          </p>
+          <div class="ornament-divider" aria-hidden="true"><span>&#10086;</span></div>
+        </div>
+
+        <div class="schedule-showcase">
+          <div class="schedule-feature-photo reveal">
+            <img
+              src="photos/prewed-baci.jpg"
+              alt="ພິທີສູ່ຂວັນ ທ້າວ ແດນພູເຂົາ &amp; ນາງ ຂັນເງິນ"
+              loading="lazy"
+            />
+            <div class="feature-photo-overlay">
+              <span data-i18n="baci_photo_kicker">Traditional Lao Baci</span>
+              <strong data-i18n="baci_photo_caption">ພິທີສູ່ຂວັນ &amp; ຜູກແຂນອວຍພອນ</strong>
+            </div>
+          </div>
+
+          <div class="schedule-stack">
+            <div class="schedule-card reveal">
+              <div class="schedule-card-head">
+                <div class="schedule-badge" data-i18n="morning_badge">ພິທີຕອນເຊົ້າ</div>
+                <span class="schedule-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <circle cx="12" cy="12" r="4" />
+                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </div>
+              <div class="schedule-time">10:00 AM</div>
+              <h3 data-i18n="morning_title">ພິທີສູ່ຂວັນ — ບ້ານເຈົ້າສາວ ບ້ານໂຕນໄຕ້</h3>
+              <p data-i18n="morning_desc">
+                ຈັດຂຶ້ນທີ່ ບ້ານເຈົ້າສາວ ບ້ານໂຕນໄຕ້ (ຕໍ່ໜ້າຫ້ອງການຕາແສງກາງແສນ) ເວລາ 10:00 ໂມງ ເພື່ອຜູກແຂນອວຍພອນໃຫ້ແກ່ຄູ່ບ່າວສາວ.
+              </p>
+            </div>
+
+            <div class="schedule-card schedule-card-accent reveal">
+              <div class="schedule-card-head">
+                <div class="schedule-badge" data-i18n="evening_badge">ງານລ້ຽງຕອນແລງ</div>
+                <span class="schedule-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M8 3h8l-1 7a3 3 0 0 1-6 0L8 3z" />
+                    <path d="M12 13v7M8 20h8" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </div>
+              <div class="schedule-time">19:00 PM</div>
+              <h3 data-i18n="evening_title">ເຊີນຮັບປະທານອາຫານ — ພັດຕະຄານ ຊຽງຂວາງໃໝ່</h3>
+              <p data-i18n="evening_desc">
+                ເວລາ 19:00 ໂມງ ຂໍເຊີນທ່ານຮ່ວມຮັບປະທານອາຫານຄ່ຳທີ່ ພັດຕະຄານ ຊຽງຂວາງໃໝ່ ເພື່ອເປັນສິລິມຸງຄຸນແກ່ຄູ່ສ້າງຄອບຄົວໃໝ່.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dress Code -->
+        <div class="dresscode-box reveal">
+          <h3 data-i18n="dresscode_title">ໂທນສີທີມງານ (Theme &amp; Dress Code)</h3>
+          <p data-i18n="dresscode_desc">ຂໍເຊີນແຂກຮ່ວມແຕ່ງກາຍໃນໂທນສີແດງ, ສີຄຳ ຫຼື ສີຂາວ ເພື່ອໃຫ້ເຂົ້າກັບບັນຍາກາດງານ</p>
+          <div class="swatches">
+            <div class="swatch-item">
+              <span class="swatch-dot" style="background: #b81416"></span>
+              <span data-i18n="color_red">ແດງສົດ (Crimson Red)</span>
+            </div>
+            <div class="swatch-item">
+              <span class="swatch-dot" style="background: #7f0c10"></span>
+              <span data-i18n="color_burgundy">ແດງເຂັ້ມ (Deep Ruby)</span>
+            </div>
+            <div class="swatch-item">
+              <span class="swatch-dot" style="background: #c9a25e"></span>
+              <span data-i18n="color_gold">ຄຳແຊມເປນ (Champagne Gold)</span>
+            </div>
+            <div class="swatch-item">
+              <span class="swatch-dot" style="background: #ffffff; border: 1px solid #d9c2c3"></span>
+              <span data-i18n="color_white">ຂາວບໍລິສຸດ (Pure White)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Pre-Wedding Photo Gallery -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Pre-Wedding Moments</span>
+          <h2 class="section-title" data-i18n="gallery_title">ອາລະບັ້ມຮູບພາບ Pre-Wedding</h2>
+          <p class="section-subtitle" data-i18n="gallery_hint">
+            ກົດທີ່ຮູບພາບເພື່ອຂະຫຍາຍເບິ່ງແບບເຕັມຈໍ ແລະ ເລື່ອນຊ້າຍ-ຂວາເພື່ອຊົມຮູບຖັດໄປ
+          </p>
+          <div class="ornament-divider" aria-hidden="true"><span>&#10086;</span></div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button
+            class="gallery-item gallery-tall reveal"
+            type="button"
+            data-category="prewed"
+            data-img="photos/prewed-royal.jpg"
+            data-caption-lo="ຊຸດພິທີຫຼູຫຼາ ແດງ-ຄຳ — ແດນພູເຂົາ &amp; ຂັນເງິນ"
+            data-caption-en="Royal Crimson &amp; Gold — Dan &amp; Khan"
+            aria-label="ເບິ່ງຮູບ Royal Crimson &amp; Gold"
+          >
+            <img src="photos/prewed-royal.jpg" alt="Royal Crimson &amp; Gold Portrait" class="gallery-photo photo-cover photo-pos-royal" loading="lazy" />
+            <span class="gallery-overlay-cap" data-i18n="cap_royal">ແດງ-ຄຳ ອັນສະຫງ່າງາມ</span>
+          </button>
+
+          <button
+            class="gallery-item gallery-wide reveal"
+            type="button"
+            data-category="prewed"
+            data-img="photos/prewed-outdoor.jpg"
+            data-caption-lo="ບັນຍາກາດກາງແຈ້ງແສງຕາເວັນ — Dan &amp; Khan"
+            data-caption-en="Sunlit Colonnade &amp; Flowing Veil — Dan &amp; Khan"
+            aria-label="ເບິ່ງຮູບ Outdoor Pre-wedding"
+          >
+            <img src="photos/prewed-outdoor.jpg" alt="Outdoor Flowing Veil Pre-wedding" class="gallery-photo photo-cover photo-pos-outdoor" loading="lazy" />
+            <span class="gallery-overlay-cap" data-i18n="cap_outdoor">ກາງແຈ້ງ &amp; ແສງອາລຸນ</span>
+          </button>
+
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-category="prewed"
+            data-img="photos/prewed-baci.jpg"
+            data-caption-lo="ພິທີສູ່ຂວັນແບບດັ້ງເດີມລາວ — Dan &amp; Khan"
+            data-caption-en="Traditional Lao Baci Ceremony — Dan &amp; Khan"
+            aria-label="ເບິ່ງຮູບ Traditional Baci"
+          >
+            <img src="photos/prewed-baci.jpg" alt="Traditional Lao Baci Portrait" class="gallery-photo photo-cover photo-pos-baci" loading="lazy" />
+            <span class="gallery-overlay-cap" data-i18n="cap_baci">ພິທີສູ່ຂວັນລາວ</span>
+          </button>
+
+          <button
+            class="gallery-item reveal"
+            type="button"
+            data-category="prewed"
+            data-img="photos/prewed-studio.jpg"
+            data-caption-lo="ຮອຍຍິ້ມແຫ່ງຄວາມສຸກ — Dan &amp; Khan"
+            data-caption-en="Joyful Studio Moments — Dan &amp; Khan"
+            aria-label="ເບິ່ງຮູບ Studio Smile"
+          >
+            <img src="photos/prewed-studio.jpg" alt="Studio Joyful Portrait" class="gallery-photo photo-cover photo-pos-studio" loading="lazy" />
+            <span class="gallery-overlay-cap" data-i18n="cap_studio">ຮອຍຍິ້ມແຫ່ງຄວາມສຸກ</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Venues & Directions -->
+    <section class="section section-tinted" id="venue">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Locations &amp; Directions</span>
+          <h2 class="section-title" data-i18n="venue_title">ສະຖານທີ່ຈັດງານທັງ 2 ຊ່ວງ</h2>
+          <div class="ornament-divider" aria-hidden="true"><span>&#10086;</span></div>
+        </div>
+
+        <div class="venue-two-col">
+          <article class="venue-info reveal">
+            <div class="venue-top">
+              <span class="venue-pill" data-i18n="venue_1_pill">10:00 AM &bull; ພິທີສູ່ຂວັນ</span>
+              <h3 data-i18n="venue_1_name">ບ້ານເຈົ້າສາວ ບ້ານໂຕນໄຕ້</h3>
+              <p class="venue-address" data-i18n="venue_1_addr">
+                ຕໍ່ໜ້າຫ້ອງການຕາແສງກາງແສນ — ວັນຈັນ ທີ 1 ກຸມພາ 2027 ເວລາ 10:00 ໂມງ
+              </p>
+            </div>
+            <div class="venue-actions">
+              <a
+                href="https://maps.app.goo.gl/Sh8y5H4LxsD4XE8p8?g_st=ic"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+                <span data-i18n="open_maps">ເປີດແຜນທີ່ Google Maps</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="venue-info reveal">
+            <div class="venue-top">
+              <span class="venue-pill" data-i18n="venue_2_pill">19:00 PM &bull; ຮັບປະທານອາຫານ</span>
+              <h3 data-i18n="venue_2_name">ພັດຕະຄານ ຊຽງຂວາງໃໝ່</h3>
+              <p class="venue-address" data-i18n="venue_2_addr">
+                ງານລ້ຽງສະຫຼອງມຸງຄຸນສົມລົດ — ວັນຈັນ ທີ 1 ກຸມພາ 2027 ເວລາ 19:00 ໂມງ
+              </p>
+            </div>
+            <div class="venue-actions">
+              <a
+                href="https://maps.app.goo.gl/wKNBonJmSpJ96VSR6?g_st=ic"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+                <span data-i18n="open_maps">ເປີດແຜນທີ່ Google Maps</span>
+              </a>
+              <button class="btn btn-outline" id="openGiftBtn" type="button" data-i18n="open_gift_btn">
+                ມອບຂອງຂວັນອອນລາຍ (QR)
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Dedicated Online Wedding Gift / Real LAO QR Codes -->
+    <section class="section section-gift" id="gift">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Wedding Gift &bull; LAPNet LAO QR</span>
+          <h2 class="section-title" data-i18n="gift_section_title">ມອບຂອງຂວັນ &amp; ສະແດງຄວາມຍິນດີອອນລາຍ</h2>
+          <p class="section-subtitle" data-i18n="gift_section_desc">
+            ສຳລັບແຂກທີ່ຢູ່ໄກ ຫຼື ບໍ່ສະດວກເດີນທາງມາຮ່ວມງານ ສາມາດສະແກນ QR ໂຄດດ້ານລຸ່ມໄດ້ເລີຍ
+          </p>
+          <div class="ornament-divider" aria-hidden="true"><span>&#10086;</span></div>
+        </div>
+
+        <div class="gift-grid">
+          <!-- Groom BCEL One -->
+          <article class="qr-card qr-card-bcel reveal">
+            <div class="qr-card-header">
+              <span class="qr-owner-pill qr-pill-red" data-i18n="qr_groom_badge">ເຈົ້າບ່າວ &bull; BCEL One</span>
+              <h3>DANPHOUKHAO SINGDALA MR</h3>
+              <p class="qr-account-num">131-12-xxxxx826 &bull; LAK</p>
+            </div>
+            <button
+              class="qr-frame-btn"
+              type="button"
+              data-open-qr-modal="bcel"
+              aria-label="ຂະຫຍາຍ QR BCEL One ເຈົ້າບ່າວ"
+            >
+              <img src="photos/qr-bcel-dan.jpg" alt="BCEL One LAO QR - Danphoukhao Singdala" class="qr-real-img" loading="lazy" />
+            </button>
+            <div class="qr-card-actions">
+              <a href="photos/qr-bcel-dan.jpg" download="BCEL-QR-Danphoukhao.jpg" class="btn btn-primary btn-sm">
+                <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span data-i18n="qr_download">ບັນທຶກຮູບ QR</span>
+              </a>
+              <button class="btn btn-outline btn-sm" type="button" data-open-qr-modal="bcel" data-i18n="qr_enlarge">
+                ຂະຫຍາຍເບິ່ງ
+              </button>
+            </div>
+          </article>
+
+          <!-- Bride LDB Bank -->
+          <article class="qr-card qr-card-ldb reveal">
+            <div class="qr-card-header">
+              <span class="qr-owner-pill qr-pill-blue" data-i18n="qr_bride_badge">ເຈົ້າສາວ &bull; LDB Bank</span>
+              <h3>KHANNGERN KHAMPHANTHONG MS</h3>
+              <p class="qr-account-num">0302 **** **** 1763 &bull; LAK</p>
+            </div>
+            <button
+              class="qr-frame-btn"
+              type="button"
+              data-open-qr-modal="ldb"
+              aria-label="ຂະຫຍາຍ QR LDB Bank ເຈົ້າສາວ"
+            >
+              <img src="photos/qr-ldb-khan.jpg" alt="LDB Bank LAO QR - Khanngern Khamphanthong" class="qr-real-img" loading="lazy" />
+            </button>
+            <div class="qr-card-actions">
+              <a href="photos/qr-ldb-khan.jpg" download="LDB-QR-Khanngern.jpg" class="btn btn-ldb btn-sm">
+                <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span data-i18n="qr_download">ບັນທຶກຮູບ QR</span>
+              </a>
+              <button class="btn btn-outline-ldb btn-sm" type="button" data-open-qr-modal="ldb" data-i18n="qr_enlarge">
+                ຂະຫຍາຍເບິ່ງ
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p class="qr-scan-tip" data-i18n="qr_scan_tip">
+          ຮອງຮັບການໂອນຂ້າມທະນາຄານຜ່ານ LAPNet (LAO QR) ທຸກທະນາຄານ
+        </p>
+      </div>
+    </section>
+
+    <!-- 9. RSVP & Guestbook -->
+    <section class="section section-red" id="rsvp">
+      <div class="rsvp-backdrop" aria-hidden="true"></div>
+      <div class="container rsvp-content">
+        <div class="section-header reveal">
+          <span class="section-kicker section-kicker-light">RSVP &amp; Wishes</span>
+          <h2 class="section-title title-light" data-i18n="rsvp_title">ຕອບຮັບຮ່ວມງານ &amp; ຂຽນຄຳອວຍພອນ</h2>
+          <p class="section-subtitle subtitle-light" data-i18n="rsvp_subtitle">
+            ກະລຸນາຕອບຮັບການເຂົ້າຮ່ວມງານວັນທີ 01.02.2027 ເພື່ອໃຫ້ຄອບຄົວ ສິງດາລາ &amp; ຄຳພັນທອງ ໄດ້ຕ້ອນຮັບທ່ານຢ່າງອົບອຸ່ນ
+          </p>
+        </div>
+
+        <div class="rsvp-grid">
+          <!-- RSVP Form -->
+          <form class="rsvp-card reveal" id="rsvpForm">
+            <div class="form-group">
+              <label for="rsvpName" data-i18n="form_name">ຊື່ ແລະ ນາມສະກຸນ *</label>
+              <input id="rsvpName" type="text" required placeholder="ຕົວຢ່າງ: ທ້າວ ບຸນທະວີ" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="rsvpStatus" data-i18n="form_status">ການເຂົ້າຮ່ວມ *</label>
+                <select id="rsvpStatus" required>
+                  <option value="attending" data-i18n="opt_yes">ຍິນດີເຂົ້າຮ່ວມງານ</option>
+                  <option value="not_attending" data-i18n="opt_no">ບໍ່ສະດວກ (ສົ່ງຄຳອວຍພອນ)</option>
+                </select>
+              </div>
+              <div class="form-group" id="guestCountGroup">
+                <label for="rsvpCount" data-i18n="form_count">ຈຳນວນແຂກ (ຄົນ)</label>
+                <select id="rsvpCount">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="rsvpWish" data-i18n="form_wish">ຄຳອວຍພອນໃຫ້ ແດນພູເຂົາ &amp; ຂັນເງິນ</label>
+              <textarea
+                id="rsvpWish"
+                rows="3"
+                placeholder="ຂໍອວຍພອນໃຫ້ ແດນພູເຂົາ & ຂັນເງິນ ຮັກແພງກັນໝັ້ນຄົງຕະຫຼອດໄປ..."
+              ></textarea>
+            </div>
+
+            <button class="btn btn-primary btn-block" type="submit" data-i18n="form_submit">
+              ສົ່ງຄຳຕອບຮັບ &amp; ຄຳອວຍພອນ
+            </button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- Wishes Wall -->
+          <div class="wishes-card reveal">
+            <div class="wishes-header">
+              <h3 data-i18n="wishes_title">ຄຳອວຍພອນຈາກແຂກ</h3>
+              <span class="wish-count-pill" id="wishCountPill">2</span>
+            </div>
+            <div class="wishes-list" id="wishesList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer + Enhanced Host Link Generator -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img src="Dankhan/1.png" alt="DK Seal" class="footer-seal" />
+      <p class="footer-names">Dan &amp; Khan</p>
+      <p class="footer-lao-names" data-i18n="footer_lao_names">ທ້າວ ແດນພູເຂົາ ສິງດາລາ &amp; ນາງ ຂັນເງິນ ຄຳພັນທອງ</p>
+      <p class="footer-date">01.02.2027 &bull; ບ້ານໂຕນໄຕ້ (10:00) &amp; ພັດຕະຄານ ຊຽງຂວາງໃໝ່ (19:00)</p>
+      <p class="footer-note" data-i18n="footer_note">( ຂໍອະໄພທີ່ບໍ່ໄດ້ມາຮຽນເຊີນທ່ານ ດ້ວຍຕົນເອງ )</p>
+
+      <details class="host-tool">
+        <summary data-i18n="host_tool_toggle">ເຄື່ອງມືສຳລັບເຈົ້າພາບ: ສ້າງລິ້ງບັດເຊີນຕາມຊື່ແຂກ (ໃສ່ໃນກອບສີຂາວ)</summary>
+        <div class="host-tool-body">
+          <div class="host-input-row">
+            <input type="text" id="hostGuestInput" placeholder="ພິມຊື່ແຂກ ເຊັ່ນ: ທ້າວ ອານຸລັກ ແລະ ຄອບຄົວ" />
+            <button class="btn btn-primary" id="copyGuestLinkBtn" type="button" data-i18n="host_copy_btn">ສ້າງ &amp; ກັອບປີ້ລິ້ງ</button>
+          </div>
+          <div class="host-result-row" id="hostResultRow" hidden>
+            <p class="host-preview-url" id="hostPreviewUrl"></p>
+            <a class="btn btn-outline btn-sm" id="hostOpenTestLink" href="#" target="_blank" rel="noopener noreferrer" data-i18n="host_open_test">
+              ເປີດທົດສອບ
+            </a>
+          </div>
+        </div>
+      </details>
+    </div>
+  </footer>
+
+  <!-- Gift QR Modal (Tabbed Real BCEL One & LDB Bank QRs) -->
+  <div class="modal" id="giftModal" hidden role="dialog" aria-modal="true" aria-labelledby="giftModalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-gift">
+      <button class="modal-close" type="button" data-close-modal aria-label="ປິດ">&times;</button>
+      <h3 id="giftModalTitle" data-i18n="gift_title">ມອບຂອງຂວັນອອນລາຍ</h3>
+      <p class="modal-sub" data-i18n="gift_desc">ສຳລັບແຂກທີ່ຢູ່ໄກ ຫຼື ບໍ່ສະດວກເດີນທາງມາຮ່ວມງານ</p>
+
+      <div class="gift-tabs" role="tablist" aria-label="ເລືອກບັນຊີທະນາຄານ">
+        <button class="gift-tab active" type="button" data-qr-tab="bcel" role="tab" aria-selected="true" data-i18n="qr_tab_bcel">
+          BCEL One (ເຈົ້າບ່າວ)
+        </button>
+        <button class="gift-tab" type="button" data-qr-tab="ldb" role="tab" aria-selected="false" data-i18n="qr_tab_ldb">
+          LDB Bank (ເຈົ້າສາວ)
+        </button>
+      </div>
+
+      <div class="gift-tab-panel" data-qr-panel="bcel">
+        <div class="modal-qr-frame">
+          <img src="photos/qr-bcel-dan.jpg" alt="BCEL One LAO QR - Danphoukhao Singdala" />
+        </div>
+        <p class="modal-qr-name">DANPHOUKHAO SINGDALA MR</p>
+        <p class="modal-qr-acct">BCEL One &bull; 131-12-xxxxx826 (LAK)</p>
+        <a href="photos/qr-bcel-dan.jpg" download="BCEL-QR-Danphoukhao.jpg" class="btn btn-primary btn-sm" data-i18n="qr_download">
+          ບັນທຶກຮູບ QR
+        </a>
+      </div>
+
+      <div class="gift-tab-panel" data-qr-panel="ldb" hidden>
+        <div class="modal-qr-frame">
+          <img src="photos/qr-ldb-khan.jpg" alt="LDB Bank LAO QR - Khanngern Khamphanthong" />
+        </div>
+        <p class="modal-qr-name">KHANNGERN KHAMPHANTHONG MS</p>
+        <p class="modal-qr-acct">LDB Bank &bull; 0302 **** **** 1763 (LAK)</p>
+        <a href="photos/qr-ldb-khan.jpg" download="LDB-QR-Khanngern.jpg" class="btn btn-ldb btn-sm" data-i18n="qr_download">
+          ບັນທຶກຮູບ QR
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Upgraded Lightbox Modal (with Prev/Next & Counter) -->
+  <div class="modal" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-lightbox">
+      <button class="modal-close" type="button" data-close-modal aria-label="ປິດ">&times;</button>
+      <div class="lightbox-stage">
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="ຮູບກ່ອນໜ້າ">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+        <div class="lightbox-preview" id="lightboxPreview"></div>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="ຮູບຖັດໄປ">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+      </div>
+      <div class="lightbox-footer">
+        <p id="lightboxCaption"></p>
+        <span class="lightbox-counter" id="lightboxCounter">1 / 4</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation Bar (Clean Inline SVGs) -->
+  <nav class="mobile-bottom-nav" aria-label="ເມນູມືຖື">
+    <a href="#invitation" data-nav="invitation">
+      <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="M3 7l9 6 9-6" />
+      </svg>
+      <span data-i18n="nav_invite">ບັດເຊີນ</span>
+    </a>
+    <a href="#schedule" data-nav="schedule">
+      <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3 2" stroke-linecap="round" />
+      </svg>
+      <span data-i18n="nav_schedule">ກຳນົດການ</span>
+    </a>
+    <a href="#gallery" data-nav="gallery">
+      <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="16" rx="2" />
+        <circle cx="8.5" cy="9" r="1.5" />
+        <path d="M21 15l-5-5L5 20" stroke-linejoin="round" />
+      </svg>
+      <span data-i18n="nav_gallery">ຮູບພາບ</span>
+    </a>
+    <a href="#gift" data-nav="gift">
+      <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <rect x="3" y="8" width="18" height="4" rx="1" />
+        <path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" />
+        <path d="M12 8c-2 0-4-1-4-3s2-2 4 0c2-2 4-2 4 0s-2 3-4 3z" />
+      </svg>
+      <span data-i18n="nav_gift">ຂອງຂວັນ</span>
+    </a>
+    <a href="#rsvp" data-nav="rsvp">
+      <svg class="mbn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z" />
+      </svg>
+      <span data-i18n="nav_rsvp">ຕອບຮັບ</span>
+    </a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
